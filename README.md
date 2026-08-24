@@ -1,4 +1,4 @@
-# AI Meeting Summarizer (Groq Ultra-Fast)
+# AI Meeting Summarizer 
 
 An intelligent, full-stack **Meeting Summarizer** application powered by **Groq Cloud API** (`whisper-large-v3` for speech-to-text and `llama-3.3-70b-versatile` for summarization).
 
